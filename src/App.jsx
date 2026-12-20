@@ -10,6 +10,7 @@ import SkillsPage from './pages/SkillsPage'
 import ExperiencePage from './pages/ExperiencePage'
 import ContactPage from './pages/ContactPage'
 import NotFoundPage from './pages/NotFoundPage'
+import PageTitle from './components/PageTitle'
 import './App.css'
 
 function ScrollToTop() {
@@ -30,6 +31,7 @@ function PortfolioApp() {
       <SiteHeader lightMode={lightMode} onThemeChange={() => setLightMode((mode) => !mode)} />
       <main>
         <ScrollToTop />
+        <PageTitle />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
