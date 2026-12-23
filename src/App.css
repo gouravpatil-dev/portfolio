@@ -475,6 +475,11 @@
   --project-accent: #c9a8ff;
   --project-bg: #241f38;
 }
+.project-card.rose,
+.project-art.rose {
+  --project-accent: #ff9fb2;
+  --project-bg: #3a2029;
+}
 .project-topline {
   display: flex;
   justify-content: space-between;
@@ -736,6 +741,52 @@
 .settle-label {
   right: 8%;
   top: 9%;
+}
+
+.density-art svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.density-art path {
+  fill: none;
+  stroke: var(--project-accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.density-art .density-fill {
+  fill: var(--project-accent);
+  stroke: none;
+  opacity: 0.16;
+}
+
+.density-art .density-lognormal {
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+  opacity: 0.6;
+}
+
+.density-art span {
+  position: absolute;
+  color: var(--project-bg);
+  background: var(--project-accent);
+  border-radius: 4px;
+  padding: 6px 9px;
+  font: 10px var(--mono);
+}
+
+.density-tail-label {
+  left: 9%;
+  top: 48%;
+  opacity: 0.72;
+}
+
+.density-implied-label {
+  right: 8%;
+  top: 12%;
 }
 
 .project-body {

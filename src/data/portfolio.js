@@ -81,6 +81,30 @@ export const projects = [
     learning: 'Designing financial logic as pure functions and keeping rounding, authorization, persistence, and API concerns separated so correctness can be tested independently.',
   },
 
+  {
+    number: '05',
+    slug: 'options-implied-rnd',
+    title: 'Options-Implied Probability Engine',
+    status: 'Live',
+    tone: 'rose',
+    stack: ['Python', 'NumPy', 'SciPy', 'pandas', 'Streamlit'],
+    github: 'https://github.com/gouravpatil-dev/options-implied-rnd',
+    live: 'https://spyodds.streamlit.app/',
+    summary: 'A quant research tool that turns SPY option prices into the full probability distribution the market is pricing in, including the odds of a crash.',
+    problem: 'Option prices hold the market\'s view of every possible outcome, but differentiating raw quotes to get at it turns bid-ask noise into negative probabilities, and Black-Scholes assumes thin tails.',
+    approach: 'Clean the option chain, infer the forward from put-call parity, fit an SVI volatility smile, then apply Breeden-Litzenberger to get the density and extend it past the last quoted strikes with GEV tails.',
+    features: [
+      'Forward and discount factor from a put-call parity regression',
+      'SVI smile fitting with butterfly-arbitrage checks',
+      'Risk-neutral density with GEV tails, compared against a lognormal',
+      'Validated on synthetic Heston data: 10% drop odds within 0.15 percentage points of the exact values',
+      'On the 21 Dec 2026 SPY snapshot, a 10%+ fall within 32 days was priced at 2.6%, versus 0.3% under a lognormal',
+      'Daily snapshot collector and forecast calibration tests',
+      'Interactive Streamlit app with CSV export',
+    ],
+    learning: 'Checking a numerical model against a known answer before trusting it on market data, and reading its output carefully: risk-neutral odds include risk premia, so they are not real-world forecasts.',
+  },
+
 ]
 
 export const skillGroups = [
