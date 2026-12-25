@@ -24,20 +24,7 @@ export const projects = [
     learning: 'Building a complete full-stack loop end to end - frontend state, an Express API layer, and a real database - and keeping it reliable for daily use.',
   },
   {
-    number: '02',
-    slug: 'policylens',
-    title: 'PolicyLens',
-    status: 'Scaffolded',
-    tone: 'blue',
-    stack: ['FastAPI', 'LangChain', 'GPT-4o', 'Pinecone', 'Next.js 15'],
-    summary: 'An AI-powered platform for making sense of insurance policies, using language models to read and explain what the fine print actually means.',
-    problem: 'Insurance policies are long, dense, and full of specific language that makes it hard for people to know what they are actually covered for.',
-    approach: 'Combine LLM-based document understanding with vector search over policy text, served through a FastAPI microservices backend and a Next.js 15 frontend.',
-    features: ['LLM-based policy document analysis', 'Vector search over policy text with Pinecone', 'Microservices architecture via FastAPI', 'Next.js 15 frontend'],
-    learning: 'Designing a microservices architecture around an LLM pipeline, and structuring retrieval-augmented analysis over long, technical documents.',
-  },
-  {
-  number: '03',
+  number: '02',
   slug: 'reading-mcp',
   title: 'ReadingMCP',
   status: 'Complete',
@@ -60,7 +47,7 @@ export const projects = [
   },
 
   {
-    number: '04',
+    number: '03',
     slug: 'settleup',
     title: 'SettleUp',
     status: 'Active development',
@@ -82,7 +69,7 @@ export const projects = [
   },
 
   {
-    number: '05',
+    number: '04',
     slug: 'options-implied-rnd',
     title: 'Options-Implied Probability Engine',
     status: 'Live',
